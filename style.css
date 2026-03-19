@@ -1,0 +1,99 @@
+header {
+  background-color: rgb(2, 7, 36); 
+  color: white;
+  text-align: center;
+  padding: 10px 10px; 
+ height:130px;
+  border-bottom: 2px solid #ffaf02;
+  box-shadow: 0 4px 10px rgba(212, 112, 17, 0.5);
+  
+}
+
+.formUser {
+  display: flex;
+  justify-content:flex-end;
+  padding-right: 20px;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+  color: rgb(255, 255, 255);
+ 
+  
+ 
+}
+
+img {
+  display: flex;
+  justify-self: center;
+  object-fit: contain;
+   transition: all 0.2s;
+}
+
+img:hover {
+  transform: scale(1.2);
+}
+
+.allUsers {
+  display: flex;
+  margin-top: 15px;
+  gap: 15px;
+  justify-content: center;
+  flex-wrap:wrap;
+  
+}
+main{
+  flex: 1;
+}
+
+.user {
+  background-color: rgba(194, 92, 25, 0.5);
+  display: flex;
+  flex-direction: row;
+  padding: 15px;
+  border-radius: 15px;
+  box-shadow: 7px 2px 4px rgb(122, 58, 14);
+  color: rgb(254, 255, 240);
+}
+
+button{
+  border-radius: 10px;
+  
+  background-color: rgb(175, 87, 15);
+  color: rgb(255, 240, 240);
+  
+  height: 28px;
+  
+}
+
+body{
+  background-color:rgb(2, 7, 36); 
+  margin:  0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  
+}
+
+.logo{
+  width: 250px; 
+  height: auto;
+  margin-bottom: 5px; 
+  filter: drop-shadow(0 0 10px rgba(238, 192, 9, 0.568)); 
+}
+
+.user img {
+  width: 120px;
+  height: 200px;
+}
+
+#rodape{
+    display: flex;
+    margin-top: auto;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(122, 58, 14);
+   padding: 15px;
+   color: rgb(237, 242, 247);
+   
+}
+
